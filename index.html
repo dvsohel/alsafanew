@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Al-Safa</title>
+
+    <!-- ✅ SEO Meta Tags -->
+    <meta name="description"
+     content="Trusted Pharma Solutions, Better Health.">
+    <meta name="keywords" content="Trusted Pharma">
+    <meta name="author" content="Al-Safa Pharmaceuticals">
+    <meta property="og:title" content="Trusted Pharma">
+    <meta property="og:description" content="Trusted Pharma Solutions, Better Health.">
+    <meta property="og:type" content="website">
+
+    <!-- ✅ Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- ✅ Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- ✅ Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <!-- ✅ Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- ✅ AOS Animation CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* ✅ Sticky Navbar */
+        .navbar {
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .navbar.sticky {
+            background: #ffffff !important;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            color: rgb(255, 255, 255) !important;
+        }
+
+        /* .navbar a.nav-link { color: rgb(255, 255, 255) !important; } */
+
+        /* ✅ Hero Section with Overlay */
+        header {
+            position: relative;
+            height: 100vh;
+            background: url(./image/Bannaermain.jpg) center/cover no-repeat;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3));
+        }
+
+        header .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* ✅ Buttons Hover */
+        .btn-custom {
+            background: #0d6efd;
+            color: white;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .btn-custom:hover {
+            transform: translateY(-3px);
+            background: #084298;
+        }
+
+        /* ✅ Prevent Horizontal Scroll */
+        html,
+        body {
+            overflow-x: hidden;
+        }
+
+        /* ✅ Contact Form Styling */
+        .contact-section {
+            background: #f8f9fa;
+            padding: 60px 0;
+        }
+
+        .contact-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+
+<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="70">
+
+    <!-- ✅ Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary navbar fixed-top py-3 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler my-2" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Contact</a>
+                    </li>
+                </ul>
+                <a href="#" class="btn btn-outline-success">Login Here</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ✅ Hero Section -->
+    <header id="home">
+        <div class="container text-left ">
+            <div class="row">
+                <div class="col-lg-7" style="margin-top: 150px !important;">
+                    <span>Better Health Solutions</span>
+                    <h1 class="display-4 fw-bold" data-aos="fade-down">Trusted Pharma Solutions, Better Health</h1>
+                    <p class="lead" data-aos="fade-up">At AlSafa Pharmaceuticals, we deliver trusted pharmaceutical
+                        solutions that promote better health and well-being. Committed to quality, safety, and
+                        innovation, we aim to provide effective, affordable medicines for healthier communities
+                        worldwide.</p>
+                    <a href="#about" class="btn btn-custom px-4 py-2 mt-3" data-aos="fade-up">Learn More</a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+
+
+    <!-- ✅ Services Section Start -->
+    <section class="services-section py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <!-- ✅ Left Image -->
+                <div class="col-lg-7">
+                    <img src="https://picsum.photos/800/500?random=5" class="img-fluid rounded-4 shadow"
+                        alt="Best Services">
+                </div>
+
+                <!-- ✅ Right Content -->
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-3">We are committed to give our best services</h2>
+                    <p class="text-muted">
+                        SinoHealth is a Pharmaceutical Manufacturing Company Focused on Creating High-quality, Safe, and
+                        Effective medicines.
+                        We combine Innovation with care to Improve Health and Well-being for People Everywhere.
+                        At SinoHealth, We’re not just Making medicine — We’re Making a Difference.
+                    </p>
+
+                    <ul class="list-unstyled text-muted mb-4 " style="margin-left: 30px;">
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> We ESTABLISHED in
+                            1996</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> We are registered
+                            company from RJSCF</li>
+                        <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i> Over Bangladesh we
+                            manufacture quality pharmaceutical products</li>
+                        <li><i class="bi bi-check-circle-fill text-primary me-2"></i> Strong reputation for
+                            cost-effective solutions with world-class standards</li>
+                    </ul>
+
+                    <a href="#" class="btn btn-primary px-4">READ MORE</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- ✅ Services Section End -->
+
+
+    <!-- WAY WE WORK SECTION START -->
+
+    <!-- Custom Styles -->
+    <style>
+        .work-card {
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1),
+                box-shadow 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .work-card i {
+            color: #0d6efd;
+            transition: transform 0.3s ease;
+        }
+
+        .work-card:hover {
+            background: linear-gradient(135deg, #0d6efd, #5cb3ff);
+            color: #fff !important;
+            transform: translateY(-8px);
+            /* box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15); */
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 10px 25px rgba(13, 110, 253, 0.2);
+            /* Soft blue glow */
+        }
+
+        /* Optional: Light gradient overlay on hover */
+        .work-card::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(120deg, rgba(255, 255, 255, 0.2) 0%, transparent 100%);
+            transition: left 0.7s ease;
+        }
+
+        .work-card:hover::after {
+            left: 100%;
+        }
+
+        .work-card:hover i {
+            color: #fff !important;
+            transform: scale(1.2);
+        }
+
+        .work-card:hover p {
+            color: #f1f1f1 !important;
+        }
+    </style>
+       <!-- AOS Init -->
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true
+        });
+    </script>
+
+
+
+    <section class="py-5" style="background:#f8f9fc;">
+        <div class="container">
+            <!-- Title -->
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="fw-bold">The Way We Work</h2>
+                <hr class="mx-auto" style="width:80px;height:3px;background:#0d6efd;opacity:1;">
+            </div>
+
+            <div class="row g-4">
+                <!-- Card 1 -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="work-card p-4 text-center h-100">
+                        <i class="bi bi-bar-chart fs-1 mb-3"></i>
+                        <h5 class="fw-semibold">Business Risk Analysis</h5>
+                        <p class="text-muted">We do business which associated with risk. We must consider a set of risk
+                            components to confirm the best quality services.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="work-card p-4 text-center h-100">
+                        <i class="bi bi-cart fs-1 mb-3"></i>
+                        <h5 class="fw-semibold">Marketing Strategy</h5>
+                        <p class="text-muted">We ensure the quality at standard price with standard marketing policies
+                            to make a sentimental deal with people to make them stakeholders.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="work-card p-4 text-center h-100">
+                        <i class="bi bi-person-circle fs-1 mb-3"></i>
+                        <h5 class="fw-semibold">Management Team</h5>
+                        <p class="text-muted">We are maintaining a world-class management organogram to use a democratic
+                            decision platform.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="800">
+                    <div class="work-card p-4 text-center h-100">
+                        <i class="bi bi-check2-circle fs-1 mb-3"></i>
+                        <h5 class="fw-semibold">Customer Engagement</h5>
+                        <p class="text-muted">Our focus is on building meaningful connections with customers through
+                            transparent communication and responsive service.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="1000">
+                    <div class="work-card p-4 text-center h-100">
+                        <i class="bi bi-speedometer2 fs-1 mb-3"></i>
+                        <h5 class="fw-semibold">Innovation Leadership</h5>
+                        <p class="text-muted">We ensure the quality at standard price with standard marketing policies
+                            to make a sentimental deal with people to make them stakeholders.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-md-6 col-lg-4" data-aos="zoom-in" data-aos-delay="1200">
+                    <div class="work-card p-4 text-center h-100">
+                        <i class="bi bi-clipboard-check fs-1 mb-3"></i>
+                        <h5 class="fw-semibold">Corporate Responsibility</h5>
+                        <p class="text-muted">Committed to ethical practices, we prioritize sustainability and community
+                            well-being in every aspect of our business operations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- WAY WE WORK SECTION END -->
+
+
+
+ <!-- BLOG SECTION START -->
+  <style>
+    .blog-img {
+      border-radius: 12px;
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+    .card-title {
+      font-weight: 600;
+    }
+    .read-more {
+      color: #007bff;
+      font-weight: 500;
+      text-decoration: none;
+    }
+    .read-more:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body class="bg-white text-dark">
+
+  <div class="container py-5">
+    <h2 class="text-center fw-bold mb-2" data-aos="fade-up">Blogs and Articles</h2>
+    <div class="text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+      <div class="mx-auto" style="width: 60px; height: 3px; background-color: #0d6efd; border-radius: 2px;"></div>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Blog Card 1 -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card border-0">
+          <img src="./image/Bannaermain.jpg" alt="Pills" class="blog-img">
+          <div class="card-body px-0">
+            <small class="text-muted d-block mb-2">June 13, 2024</small>
+            <h5 class="card-title mb-2">Understanding Antibiotics: Focus on Amoxicillin…</h5>
+            <p class="card-text text-muted mb-2" style="font-size: 14px;">
+              Give lady of they such they sure it. Me contained explained my education. Vulgar as hearts by garret...
+            </p>
+            <a href="#" class="read-more">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Card 2 -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card border-0">
+          <img src="./image/Bannaermain.jpg" alt="Lab" class="blog-img">
+          <div class="card-body px-0">
+            <small class="text-muted d-block mb-2">June 13, 2024</small>
+            <h5 class="card-title mb-2">Understanding Antibiotics: Focus on Amoxicillin…</h5>
+            <p class="card-text text-muted mb-2" style="font-size: 14px;">
+              Give lady of they such they sure it. Me contained explained my education. Vulgar as hearts by garret...
+            </p>
+            <a href="#" class="read-more">READ MORE</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Blog Card 3 -->
+      <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+        <div class="card border-0">
+          <img src="./image/Bannaermain.jpg" alt="Pills Again" class="blog-img">
+          <div class="card-body px-0">
+            <small class="text-muted d-block mb-2">July 17, 2025</small>
+            <h5 class="card-title mb-2">Understanding Antibiotics: Focus on Amoxicillin…</h5>
+            <p class="card-text text-muted mb-2" style="font-size: 14px;">
+              Give lady of they such they sure it. Me contained explained my education. Vulgar as hearts by garret...
+            </p>
+            <a href="#" class="read-more">READ MORE</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Show More Button -->
+    <div class="text-center mt-5" data-aos="zoom-in" data-aos-delay="500">
+      <button class="btn btn-primary px-4 py-2">SHOW MORE</button>
+    </div>
+  </div>
+
+    <script>
+    AOS.init({
+      once: true, // animation happens only once
+      duration: 800, // animation duration
+      easing: 'ease-in-out'
+    });
+  </script>
+
+  <!-- BLOG SECTION END -->
+
+
+    <!-- ✅ About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-4" data-aos="fade-down">About Us</h2>
+            <p class="text-center" data-aos="fade-up">This is a demo about section with smooth animations and clean UI.
+            </p>
+        </div>
+    </section>
+
+    <!-- ✅ Contact Section -->
+    <section class="contact-section py-5 bg-light">
+        <div class="container">
+            <div class="row g-5">
+
+                <!-- Left Info -->
+                <div class="col-lg-5">
+                    <h2 class="fw-bold mb-3">Have Questions? Get in touch!</h2>
+                    <p class="text-muted">We’re here to assist you with any inquiries. Contact us anytime!</p>
+
+                    <h5 class="fw-semibold mt-4">Head Office</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                            National University Board Bazar, Gazipur Sadar, Gazipur, Dhaka, Bangladesh
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope-fill text-primary me-2"></i>
+                            sinohealthpharmaceuticals@gmail.com
+                        </li>
+                        <li>
+                            <i class="bi bi-phone-fill text-primary me-2"></i>
+                            +88 01710259688 / +88 01646151682
+                        </li>
+                    </ul>
+
+                    <div class="social-icons mt-4">
+                        <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-dark fs-4 me-3"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="text-dark fs-4"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Right Form -->
+                <div class="col-lg-7">
+                    <form class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label class="form-label">Your Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                            <div class="invalid-feedback">Please enter your name.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Subject</label>
+                            <input type="text" class="form-control" placeholder="Enter subject" required>
+                            <div class="invalid-feedback">Please enter a subject.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Your message (optional)</label>
+                            <textarea class="form-control" rows="4" placeholder="Write your message"></textarea>
+                        </div>
+                        <button class="btn btn-primary px-4" type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ Footer -->
+    <footer class="text-center py-3 bg-dark text-white">
+        <p class="mb-0">&copy; 2025 YourBrand. All Rights Reserved.</p>
+    </footer>
+
+    <!-- ✅ Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- ✅ AOS Animation JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+
+        // ✅ Navbar Scroll Effect
+        window.addEventListener("scroll", function () {
+            document.querySelector(".navbar").classList.toggle("sticky", window.scrollY > 50);
+        });
+
+        // ✅ Bootstrap Form Validation
+        (() => {
+            'use strict';
+            const forms = document.querySelectorAll('.needs-validation');
+            Array.from(forms).forEach(form => {
+                form.addEventListener('submit', e => {
+                    if (!form.checkValidity()) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                    }
+                    form.classList.add('was-validated');
+                }, false);
+            });
+        })();
+    </script>
+</body>
+
+</html>
